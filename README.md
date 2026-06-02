@@ -1,0 +1,2 @@
+# personal-style-consultation-minutes
+个人形象设计咨询会风格诊断纪要全栈系统——前端展示虚拟试衣与色板，后端处理形象顾问与客户交谈，Whisper转写体型场合需求，pyannote标记顾问，OpenAI生成色彩季型、风格建议与购物清单摘要，Markdown邮件作为个人风格档案
